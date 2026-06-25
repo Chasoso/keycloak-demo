@@ -1,0 +1,49 @@
+.env
+terraform.tfvars
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Local Keycloak/Terraform build artifacts
+keycloak/providers/*.jar
+keycloak/providers/*.zip
+keycloak/providers/*.tmp
+keycloak/providers/*.log
+keycloak/themes/*/target/
+keycloak/themes/*/build/
+keycloak/themes/*/*.jar
+demo-app/node_modules/
+demo-app/dist/
+demo-app/.vite/
+
+# Terraform worktree artifacts
+terraform/keycloak/.terraform/
+terraform/keycloak/*.tfstate
+terraform/keycloak/*.tfstate.*
+terraform/keycloak/terraform.tfvars
+terraform/keycloak/terraform-debug.log
+terraform/keycloak/terraform-trace*.log
+
+# Local Keycloak extraction / debugging artifacts
+_extracted_theme_*.ftl
+auth-dom.html
+auth-dump.err
+auth-dump.txt
+dummy.zip
+org.keycloak.keycloak-themes-*.jar
+
+# Local browser profiles used for manual verification
+chrome-profile/
+chrome-profile-2/
+chrome-profile-3/
+
+# Test screenshots / verification artifacts
+docs/screenshots/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store

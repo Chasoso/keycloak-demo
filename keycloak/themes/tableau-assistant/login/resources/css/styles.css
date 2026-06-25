@@ -1,0 +1,582 @@
+:root {
+  --kc-bg: #f3f4f6;
+  --kc-card-bg: #ffffff;
+  --kc-text: #3f3f46;
+  --kc-heading: #2f3033;
+  --kc-muted: #8f9399;
+  --kc-border: #dcdfe4;
+  --kc-border-soft: #eceef2;
+  --kc-primary: #555557;
+  --kc-primary-hover: #444446;
+  --kc-danger: #b42318;
+  --kc-danger-bg: #fff1f0;
+  --kc-danger-border: #f2c0bc;
+  --kc-success: #2f855a;
+  --kc-radius-xl: 22px;
+  --kc-radius-lg: 18px;
+  --kc-radius-md: 12px;
+  --kc-shadow-soft: 0 14px 42px rgba(40, 44, 52, 0.06);
+  --kc-font:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "Noto Sans JP",
+    "Hiragino Sans",
+    "Yu Gothic UI",
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  font-family: var(--kc-font);
+  color: var(--kc-text);
+  background: var(--kc-bg) !important;
+  line-height: 1.6;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+body.login-pf,
+body.ta-body {
+  background: var(--kc-bg) !important;
+  color: var(--kc-text);
+}
+
+.ta-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 18px;
+  background: var(--kc-bg);
+}
+
+.ta-card {
+  width: min(480px, calc(100vw - 48px));
+  max-width: calc(100vw - 48px);
+  background: var(--kc-card-bg);
+  border: 1px solid var(--kc-border);
+  border-radius: var(--kc-radius-xl);
+  box-shadow: var(--kc-shadow-soft);
+  padding: 34px 34px 30px;
+}
+
+.ta-brand {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 26px;
+  text-align: center;
+}
+
+.ta-brand-kicker {
+  color: var(--kc-muted);
+  font-size: 0.92rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+}
+
+.ta-title,
+.ta-title h1 {
+  margin: 0;
+  color: var(--kc-heading);
+  font-size: 1.55rem;
+  font-weight: 850;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+}
+
+.ta-subtitle {
+  margin: 0;
+  color: var(--kc-muted);
+  font-size: 0.95rem;
+  font-weight: 550;
+}
+
+.ta-content {
+  display: grid;
+  gap: 16px;
+}
+
+.ta-required-note {
+  color: var(--kc-muted);
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.ta-required-mark {
+  color: var(--kc-danger);
+  font-weight: 900;
+}
+
+.ta-alert,
+.alert,
+.kc-feedback-error,
+.kc-feedback-info,
+.kc-feedback-success,
+.kc-feedback-warning,
+.pf-v5-c-alert {
+  border-radius: var(--kc-radius-md);
+  border: 1px solid var(--kc-danger-border);
+  background: var(--kc-danger-bg);
+  color: var(--kc-danger);
+  box-shadow: none;
+}
+
+.ta-alert {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 14px 16px;
+}
+
+.ta-alert--success {
+  border-color: rgba(47, 133, 90, 0.2);
+  background: rgba(47, 133, 90, 0.08);
+  color: var(--kc-success);
+}
+
+.ta-alert--warning {
+  border-color: rgba(211, 153, 0, 0.22);
+  background: rgba(255, 241, 197, 0.7);
+  color: #8a6400;
+}
+
+.ta-alert--info {
+  border-color: var(--kc-border);
+  background: #f8f9fb;
+  color: var(--kc-text);
+}
+
+.ta-alert__title {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  font-weight: 650;
+}
+
+.ta-body-stack,
+.ta-form {
+  display: grid;
+  gap: 16px;
+}
+
+.ta-form-shell,
+#kc-form,
+#kc-form-wrapper {
+  width: 100%;
+}
+
+.ta-field,
+.form-group,
+.pf-v5-c-form__group {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.ta-label,
+label,
+.pf-v5-c-form__label-text,
+.pf-v5-c-form__label {
+  color: var(--kc-text);
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.ta-input,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="url"],
+input[type="search"],
+input[type="number"],
+select,
+textarea,
+.pf-v5-c-form-control {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--kc-border);
+  border-radius: var(--kc-radius-md);
+  background: #fff;
+  color: var(--kc-text);
+  box-shadow: none;
+  padding: 0.84rem 1rem;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+textarea {
+  min-height: 112px;
+  resize: vertical;
+}
+
+.ta-input::placeholder,
+input::placeholder,
+textarea::placeholder {
+  color: #a9adb5;
+  font-weight: 550;
+}
+
+.ta-input:focus,
+input:focus,
+select:focus,
+textarea:focus,
+.pf-v5-c-form-control:focus,
+.pf-v5-c-form-control:focus-visible {
+  outline: none;
+  border-color: #8d9097;
+  box-shadow: 0 0 0 4px rgba(80, 80, 80, 0.08);
+}
+
+.ta-input[aria-invalid="true"],
+input[aria-invalid="true"],
+textarea[aria-invalid="true"],
+.pf-v5-c-form-control[aria-invalid="true"] {
+  border-color: var(--kc-danger);
+  background: #fff;
+}
+
+.ta-field-error,
+#input-error,
+#input-error-username,
+.kc-input-error-message,
+.kc-feedback-text {
+  color: var(--kc-danger);
+  font-size: 0.87rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.ta-password-field {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid var(--kc-border);
+  border-radius: var(--kc-radius-md);
+  background: #fff;
+}
+
+.ta-password-field:focus-within {
+  border-color: #8d9097;
+  box-shadow: 0 0 0 4px rgba(80, 80, 80, 0.08);
+}
+
+.ta-password-field .ta-input {
+  min-width: 0;
+  flex: 1 1 auto;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.ta-input--readonly {
+  background: #fafafa;
+  color: #63656b;
+}
+
+.ta-password-toggle,
+.pf-c-input-group .pf-c-button.pf-m-control,
+button[data-password-toggle] {
+  width: 48px;
+  min-height: 48px;
+  border: 0;
+  border-left: 1px solid var(--kc-border);
+  border-radius: 0;
+  background: #f8f9fb;
+  color: #6b7077;
+  box-shadow: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.ta-password-toggle:hover,
+.pf-c-input-group .pf-c-button.pf-m-control:hover,
+button[data-password-toggle]:hover {
+  background: #f0f1f3;
+}
+
+.ta-row,
+#kc-form-options {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.ta-row--between {
+  margin-top: -2px;
+}
+
+.ta-checkbox,
+.checkbox label,
+.form-check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--kc-text);
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.ta-checkbox input,
+.checkbox input,
+.form-check-input {
+  width: 16px;
+  height: 16px;
+  min-height: 16px;
+  margin: 0;
+  accent-color: var(--kc-primary);
+}
+
+.ta-link,
+a,
+.card-pf a,
+.login-pf a {
+  color: #4b5563;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ta-link:hover,
+a:hover,
+.card-pf a:hover,
+.login-pf a:hover {
+  text-decoration: underline;
+}
+
+.ta-actions,
+#kc-form-buttons,
+.form-actions,
+.kc-button-group {
+  display: grid;
+  gap: 12px;
+}
+
+.ta-button,
+input[type="submit"],
+button[type="submit"],
+.pf-c-button,
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.78rem 1rem;
+  border: 0;
+  border-radius: var(--kc-radius-md);
+  font: inherit;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  box-shadow: none;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  vertical-align: middle;
+}
+
+.ta-button--primary,
+#kc-login,
+.btn-primary,
+.pf-c-button.pf-m-primary,
+button[type="submit"] {
+  background: var(--kc-primary);
+  color: #fff;
+}
+
+.ta-button--primary:hover,
+#kc-login:hover,
+.btn-primary:hover,
+.pf-c-button.pf-m-primary:hover,
+button[type="submit"]:hover {
+  background: var(--kc-primary-hover);
+  color: #fff;
+}
+
+.ta-button--secondary,
+.btn-secondary,
+.pf-c-button.pf-m-secondary {
+  background: #f8f9fb;
+  color: #4d5157;
+  border: 1px solid var(--kc-border);
+}
+
+.ta-button--secondary:hover,
+.btn-secondary:hover,
+.pf-c-button.pf-m-secondary:hover {
+  background: #f0f1f3;
+}
+
+.ta-button--block {
+  width: 100%;
+}
+
+.ta-footer {
+  display: grid;
+  gap: 16px;
+  margin-top: 4px;
+  padding-top: 18px;
+  border-top: 1px solid var(--kc-border-soft);
+}
+
+.ta-social {
+  display: grid;
+  gap: 14px;
+}
+
+.ta-social__divider {
+  height: 1px;
+  background: var(--kc-border-soft);
+}
+
+.ta-social__title {
+  margin: 0;
+  color: var(--kc-muted);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.ta-social__list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+}
+
+.ta-social__list--grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ta-social__item {
+  min-width: 0;
+}
+
+.ta-social__link {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 0.78rem 1rem;
+  border: 1px solid var(--kc-border);
+  border-radius: var(--kc-radius-md);
+  background: #fff;
+  color: var(--kc-text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ta-social__link:hover {
+  background: #fafafa;
+  text-decoration: none;
+}
+
+.ta-registration,
+#kc-registration-container,
+#kc-info {
+  display: grid;
+  gap: 10px;
+}
+
+.ta-registration__content,
+#kc-registration,
+#kc-info-wrapper {
+  color: var(--kc-text);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.ta-info {
+  color: var(--kc-text);
+}
+
+.ta-info-message {
+  display: grid;
+  gap: 12px;
+}
+
+.ta-info-message .instruction {
+  margin: 0;
+  color: var(--kc-text);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.ta-info-actions {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.ta-info-actions .ta-button {
+  width: 100%;
+  min-height: 48px;
+  white-space: normal;
+  text-align: center;
+}
+
+.ta-info__content p,
+.ta-info__content li {
+  color: var(--kc-text);
+}
+
+.kc-input-error-message,
+.pf-v5-c-form__helper-text {
+  color: var(--kc-muted);
+}
+
+.pf-v5-c-alert__title {
+  color: inherit;
+  font-weight: 800;
+}
+
+@media (max-width: 768px) {
+  .ta-page {
+    padding: 16px;
+  }
+
+  .ta-card {
+    width: min(100%, 300px);
+    max-width: 300px;
+    padding: 28px 20px 24px;
+    border-radius: 20px;
+  }
+
+  .ta-brand {
+    margin-bottom: 22px;
+    gap: 8px;
+  }
+
+  .ta-title,
+  .ta-title h1 {
+    font-size: 1.3rem;
+  }
+
+  .ta-social__list--grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ta-password-toggle,
+  .pf-c-input-group .pf-c-button.pf-m-control,
+  button[data-password-toggle] {
+    width: 46px;
+  }
+}
